@@ -21,7 +21,7 @@ You can write whatever you want in the editor. You have headings, paragraphs, ta
 ar > o / _^
 ```
 Then in the lexicon tab, on the word *hablar*, that cell will be replaced with 'hablo'. Cells which do not have `/` or `>` in them are ignored. 
-To learn more about writing sound change rules in Lexicanter, read the Pronunciation Rules page. 
+To learn more about writing sound change rules in Lexicanter, read the [Pronunciation Rules](https://github.com/Saturnine-Softworks/Lexicanter/wiki/Pronunciation-Rules) page. 
 
 ## In the Lexicon
 After creating inflection groups, a dropdown labelled 'Inflections' will appear in the lexical entries underneath the senses to which that inflection group applies. 
