@@ -13,7 +13,7 @@ The alphabet field is where you organize the alphabet of your conlang. This will
 Below the Alphabet panel we have the Editor panel on the left, where you can add new words and edit existing words.
 In the Editor panel, you’ll see three text boxes when using the default settings. There are some advanced settings which alter the appearance of this tab, which you can read about on other pages in this wiki. 
 ### New Word & Pronunciation
-The text box under ‘New Word’ is where you type your new words. The intention is that you use your romanized orthography here, although technically this is not necessary. Under this text box is where the pronunciation will automatically fill in. Lexicanter automatically updates pronunciations in your lexicon based on rules you can specify in the Phonology tab. See [Pronunciation Rules] to read up on how to write these. 
+The text box under ‘New Word’ is where you type your new words. The intention is that you use your romanized orthography here, although technically this is not necessary. Under this text box is where the pronunciation will automatically fill in. Lexicanter automatically updates pronunciations in your lexicon based on rules you can specify in the Phonology tab. See [Pronunciation Rules](https://github.com/Saturnine-Softworks/Lexicanter/wiki/Pronunciation-Rules) to read up on how to write these. 
 ### Irregular Pronunciations
 If the pronunciation is manually altered, it will not automatically update unless the word itself is edited, so keep this in mind when making manual changes.
 
