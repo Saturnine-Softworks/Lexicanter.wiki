@@ -58,7 +58,7 @@ E :: e, i
 P > F / _E
 P > K
 ```
-This takes up a few more lines, but now we can re-use these named categories in further rules should need to. 
+This takes up a few more lines, but now we can re-use these named categories in further rules should we need to. 
 
 ## Advanced Usage
 Now that we understand the basics, let's look at how Lexicanter's sound change engine can deal with common and important edge cases.
