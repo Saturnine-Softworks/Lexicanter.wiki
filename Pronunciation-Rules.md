@@ -135,6 +135,24 @@ As you can see, this works with categories as well.
 
 ### Reduplication
 In rare cases, a grapheme or sequence of graphemes may always be pronounced multiple times. For these cases, we can use `_` in the substitution to represent the entire captured pattern.
+This is also useful in some cases for auto-inflection rules. 
 The following rule turns /er/ into /erer/ wherever it comes in the middle of a word:
 ```
 er > __ / ._.
+```
+
+### Prefixes & Suffixes
+When writing rules for auto-inflections, you may need to add prefixes and suffixes to a word. You can write such rules using an insertion format. (For these, `#` typically looks better than `^`). 
+Adds a suffix:
+```
+/ate/._#
+```
+Adds a prefix:
+```
+/eta/#_.
+```
+Alternatively, you can replace the word boundary itself. Equivalent to the rules above:
+```
+# > ate / ._
+# > eta / _.
+```
