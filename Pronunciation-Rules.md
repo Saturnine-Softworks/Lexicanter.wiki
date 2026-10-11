@@ -96,6 +96,8 @@ y > ɪ / ^_
 ```
 
 ### Exceptions
+- *Note: Exceptions work when using Tadpole.Lexc but **not** when using the Legacy engine. You can change your sound change engine under Settings. This setting is file-specific.*
+
 Sometimes a grapheme has a pronunciation in all except a specific case. 
 For example, this rule turns all ⟨x⟩ into /ks/ as long as they are preceded by anything except /e/ or /i/:
 ```
@@ -107,7 +109,7 @@ x > ks / {^, {!e, i}}_
 ```
 or write it as two rules:
 ```
-x > ks / {e, i}_
+x > ks / {!e, i}_
 x > ks / ^_
 ```
 There are usually multiple ways to get things to happen. 
