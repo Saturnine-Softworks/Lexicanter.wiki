@@ -1,5 +1,5 @@
 # The Sound Change Engine
-Lexicanter uses custom-built sound change engines to allow you to configure automatic orthography to phonetic notation conversion. This documentation describes how to use the Legacy and Tadpole.Lexc engines. (To learn how to use the more powerful, more complex Tadpole engine, see the section labeled Tadpole.)
+Lexicanter uses custom-built sound change engines to allow you to configure automatic orthography to phonetic notation conversion. This documentation describes how to use the Legacy and Tadpole.Lexc engines. (To learn how to use the more powerful, more complex Tadpole engine, see [Zhuriel's guide](https://zhuriel.codeberg.page/tadpole/index.html)). 
 
 If you're not familiar with sound change appliers, you might be lost here, and if you *are* familiar with sound change appliers, you might be wondering how such a thing is supposed to be used to convert your romanization to IPA. In any case, let's start from the beginning. 
 
